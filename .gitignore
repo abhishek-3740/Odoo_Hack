@@ -73,3 +73,8 @@ scratch/
 session-ses_*.md
 backend_fastapi/conversation_export.*
 *.dump
+
+# The frontend's source library is application code, not a Python artifact.
+# The generic "lib/" rule above must not hide it from Git.
+!frontend/src/lib/
+!frontend/src/lib/**
