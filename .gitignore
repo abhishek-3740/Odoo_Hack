@@ -50,6 +50,8 @@ frontend/.wrangler/
 **/.env.*
 !**/.env.example
 !**/.env.local.example
+# Public production build config (API/WebSocket URLs are not secrets).
+!frontend/.env.production
 
 # IDE & Editor files
 .idea/
