@@ -42,6 +42,7 @@ frontend/dist/
 **/dist/
 .vite/
 **/target/
+frontend/.wrangler/
 
 # Local configuration and secrets
 .env
