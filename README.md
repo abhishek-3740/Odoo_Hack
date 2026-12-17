@@ -4,6 +4,16 @@
 
 The current application is a React 19 + TypeScript single-page app backed by a FastAPI service and PostgreSQL.
 
+> [!IMPORTANT]
+> ## 🚀 Live Demo
+>
+> [![Open DealFlow360](https://img.shields.io/badge/Open_DealFlow360-Live_App-2ea44f?style=for-the-badge)](https://dealflow360.rajakabhishek220.workers.dev/)
+>
+> **https://dealflow360.rajakabhishek220.workers.dev/**
+>
+> To try it, open **Sign in**, click **Use a demo persona**, and choose a card.
+
+
 ---
 
 ## Contents
@@ -23,11 +33,6 @@ The current application is a React 19 + TypeScript single-page app backed by a F
 - [License](#license)
 
 ---
-
-
-**Live app:** [dealflow360.rajakabhishek220.workers.dev](https://dealflow360.rajakabhishek220.workers.dev/)
-
-To try it, open **Sign in**, click **Use a demo persona**, and choose a card.
 
 
 ## What it does
