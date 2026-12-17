@@ -24,6 +24,12 @@ The current application is a React 19 + TypeScript single-page app backed by a F
 
 ---
 
+
+**Live app:** [dealflow360.rajakabhishek220.workers.dev](https://dealflow360.rajakabhishek220.workers.dev/)
+
+To try it, open **Sign in**, click **Use a demo persona**, and choose a card.
+
+
 ## What it does
 
 - **CPQ and pricing** — 34-digit decimal arithmetic, volume and tier pricing, one-time and recurring charges, and a SHA-256 commercial hash that seals the exact terms of each quotation version.
